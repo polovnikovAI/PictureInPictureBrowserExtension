@@ -1,0 +1,147 @@
+:root {
+    --neon-blue: #00ffff;
+    --neon-pink: #ff00ff;
+    --dark-bg: #111827;
+    --white: #ffffffce;
+}
+
+body {
+    width: 250px;
+    height: 350px;
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+    background-color: var(--dark-bg);
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--white);
+    overflow: hidden;
+}
+
+.neon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: transparent;
+}
+
+.neon-header {
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--neon-blue);
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.5), 0 0 10px rgba(0, 255, 255, 0.8),
+        0 0 15px var(--neon-blue);
+}
+
+.image-wrapper {
+    flex-grow: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.gekko-logo {
+    width: 300px;
+    height: 300px;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+    border-radius: 5px;
+    transition: all 0.5s;
+}
+
+.neon-button {
+    margin-top: auto;
+    padding: 15px 30px;
+    font-size: 1em;
+    font-weight: 600;
+    border: 3px solid var(--neon-pink);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--neon-pink);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 5px rgba(255, 0, 255, 0.4), 0 0 10px rgba(255, 0, 255, 0.8);
+    text-shadow: 0 0 3px rgba(255, 0, 255, 0.8);
+}
+
+.neon-button:hover {
+    color: var(--white);
+    font-weight: 700;
+    background-color: var(--neon-pink);
+    box-shadow: 0 0 10px var(--neon-pink), 0 0 20px var(--neon-pink), 0 0 30px var(--neon-pink),
+        0 0 40px var(--neon-pink);
+    text-shadow: none;
+    transform: scale(1.05);
+}
+
+.work-display {
+    height: 50px;
+    width: 100%;
+    position: relative;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.work-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5em;
+    font-weight: 900;
+    color: var(--neon-blue);
+    opacity: 0;
+    transition: opacity 0.5s ease-out, transform 0.3s;
+    text-shadow: 1px 1px 0 #1f7d7d, 2px 2px 0 #1f7d7d, 3px 3px 0 #1f7d7d, 4px 4px 0 #1f7d7d,
+        0 0 15px rgba(0, 255, 255, 0.8), 0 0 30px var(--neon-blue);
+}
+
+.work-text.visible {
+    opacity: 1;
+
+    transform: translate(-50%, -50%) scale(1.05);
+}
+
+.volume-control {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: var(--neon-pink);
+    font-size: 0.9em;
+}
+
+#volumeSlider {
+    width: 80%;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    border-radius: 3px;
+    background: #333;
+    outline: none;
+    transition: opacity 0.2s;
+}
+
+#volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--neon-pink);
+    cursor: pointer;
+    box-shadow: 0 0 5px var(--neon-pink);
+}

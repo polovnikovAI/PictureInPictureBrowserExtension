@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Project PPictureInPicture",
+    "version": "1.4.3",
+    "description": "Расширение активирует режим картинка в картинке(twitch, youtube)",
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "lizard-48.png"
+    },
+    "permissions": ["activeTab", "scripting", "storage"],
+    "host_permissions": ["*://*.twitch.tv/*", "*://*.youtube.com/*"],
+    "commands": {
+        "exit-pip": {
+            "suggested_key": {
+                "default": "Alt+P",
+                "mac": "Alt+P"
+            },
+            "description": "Выход из режима Картинка в Картинке"
+        }
+    }
+}

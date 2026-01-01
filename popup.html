@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Project PiP</title>
+        <link
+            rel="stylesheet"
+            href="popup.css"
+        />
+    </head>
+    <body>
+        <div class="neon-container">
+            <h1 class="neon-header">EXTENSION PPiP</h1>
+
+            <div class="image-wrapper">
+                <img
+                    src="gekko.png"
+                    alt="Gekko Logo"
+                    class="gekko-logo"
+                />
+            </div>
+
+            <div
+                id="work-display"
+                class="work-display"
+            ></div>
+
+            <div class="volume-control">
+                <label for="volumeSlider">Громкость:</label>
+                <input
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="100"
+                    class="slider"
+                    id="volumeSlider"
+                />
+            </div>
+
+            <button
+                id="activateButton"
+                class="neon-button"
+            >
+                АКТИВИРОВАТЬ
+            </button>
+        </div>
+
+        <script
+            src="popup.js"
+            type="module"
+        ></script>
+    </body>
+</html>
